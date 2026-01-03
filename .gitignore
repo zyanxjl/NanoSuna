@@ -1,0 +1,46 @@
+# General
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Python / Backend
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/.env
+backend/.venv
+backend/env/
+backend/*.spec
+backend/build/
+backend/dist/
+backend/*.egg-info/
+backend/htmlcov/
+backend/.coverage
+backend/.pytest_cache/
+# Supabase specific
+backend/supabase/.temp/
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.turbo/
+frontend/.vercel/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
